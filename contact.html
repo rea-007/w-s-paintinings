@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <div class="logo">
+            <h2><a href="#">W S Paintiners<span></span></a></h2>
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contact Header -->
+    <section class="contact-header">
+        <h1>Get In Touch</h1>
+        <p>Contact us for painting, waterproofing, or plastering services in Cape Town.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            <p><strong>Location:</strong> Cape Town, South Africa</p>
+            <p><strong>Email:</strong> siyabongasiziba843@gmail.com</p>
+            <p><strong>Phone:</strong> 064 169 9543 • 076 382 5657</p>
+
+            <p>We respond quickly! Feel free to send us a message for quotes or bookings.</p>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form action="mailto:siyabongasiziba843@gmail.com" method="GET" enctype="text/plain">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="Full Name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="Phone Number" placeholder="Enter your phone number" required>
+
+                <label for="service">Service Needed</label>
+                <select id="service" name="Service Needed" required>
+                    <option value="Painting">Painting</option>
+                    <option value="Waterproofing">Waterproofing</option>
+                    <option value="Plastering">Plastering</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="Message" placeholder="Tell us about your project" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 W S Paintiners. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
